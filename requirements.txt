@@ -1,0 +1,6 @@
+flask
+pytesseract
+Pillow
+pdfminer.six
+thefuzz
+flask-cors

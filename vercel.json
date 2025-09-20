@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/*.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    { "src": "/GST/verify", "dest": "api/gst_verify.py" },
+    { "src": "/UDHYAM/verify", "dest": "api/udyam_verify.py" }
+  ]
+}
